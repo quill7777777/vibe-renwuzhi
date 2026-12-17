@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220">
+  <rect width="960" height="220" rx="16" fill="#0a1622"/>
+  <text x="48" y="58" font-family="sans-serif" font-size="26" fill="#f2c97d" font-weight="bold">《耕者有其田！》· 抖音实测数据</text>
+  <g font-family="sans-serif" text-anchor="middle">
+    <text x="140" y="128" font-size="52" fill="#ffffff" font-weight="bold">16.6万</text>
+    <text x="140" y="168" font-size="20" fill="#9db4c8">播放量</text>
+    <text x="370" y="128" font-size="52" fill="#ffffff" font-weight="bold">1万</text>
+    <text x="370" y="168" font-size="20" fill="#9db4c8">点赞</text>
+    <text x="590" y="128" font-size="52" fill="#ffffff" font-weight="bold">1841</text>
+    <text x="590" y="168" font-size="20" fill="#9db4c8">分享</text>
+    <text x="810" y="128" font-size="52" fill="#ffffff" font-weight="bold">1407</text>
+    <text x="810" y="168" font-size="20" fill="#9db4c8">收藏</text>
+  </g>
+</svg>

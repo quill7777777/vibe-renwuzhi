@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#0a1622"/>
+  <g font-family="serif" text-anchor="middle">
+    <g><rect x="20" y="20" width="293" height="153" rx="10" fill="#3a2c1c"/><text x="166" y="92" font-size="40" fill="#f2c97d">十九岁</text><text x="166" y="128" font-size="18" fill="#d8c9a8">董存瑞</text></g>
+    <g><rect x="333" y="20" width="293" height="153" rx="10" fill="#16283c"/><text x="480" y="92" font-size="40" fill="#f2c97d">百家饭</text><text x="480" y="128" font-size="18" fill="#d8c9a8">彭湃 × 彭士禄</text></g>
+    <g><rect x="646" y="20" width="293" height="153" rx="10" fill="#2c1c1c"/><text x="793" y="92" font-size="40" fill="#f2c97d">红贝雷</text><text x="793" y="128" font-size="18" fill="#d8c9a8">托马斯·桑卡拉</text></g>
+    <g><rect x="20" y="193" width="293" height="153" rx="10" fill="#14202e"/><text x="166" y="265" font-size="40" fill="#f2c97d">孤军</text><text x="166" y="301" font-size="18" fill="#d8c9a8">四行仓库 · 1941</text></g>
+    <g><rect x="333" y="193" width="293" height="153" rx="10" fill="#241c14"/><text x="480" y="265" font-size="40" fill="#f2c97d">一箱钱</text><text x="480" y="301" font-size="18" fill="#d8c9a8">康珠扎西</text></g>
+    <g><rect x="646" y="193" width="293" height="153" rx="10" fill="#1e2e1a"/><text x="793" y="265" font-size="40" fill="#f2c97d">袁隆平</text><text x="793" y="301" font-size="18" fill="#d8c9a8">只在田里找答案的人</text></g>
+    <g><rect x="20" y="366" width="293" height="153" rx="10" fill="#e8e0cc"/><text x="166" y="438" font-size="40" fill="#3a2c1c">病隙</text><text x="166" y="474" font-size="18" fill="#6b5a3e">死是不必急于求成的事</text></g>
+    <g><rect x="333" y="366" width="293" height="153" rx="10" fill="#7a1f14"/><text x="480" y="438" font-size="36" fill="#ffd9a0">耕者有其田！</text><text x="480" y="474" font-size="18" fill="#f2c97d">16.6万播放</text></g>
+    <g><rect x="646" y="366" width="293" height="153" rx="10" fill="#101418"/><text x="793" y="438" font-size="34" fill="#f2c97d">顶不住的椅子</text><text x="793" y="474" font-size="18" fill="#d8c9a8">代理二把手的 417 天</text></g>
+  </g>
+</svg>
