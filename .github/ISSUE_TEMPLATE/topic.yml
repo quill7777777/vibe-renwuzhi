@@ -1,0 +1,13 @@
+name: 选题建议
+description: 想看我做谁
+title: "[选题] "
+labels: ["topic"]
+body:
+  - type: input
+    attributes:
+      label: 人物
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 为什么值得做（一手史料线索更好）
