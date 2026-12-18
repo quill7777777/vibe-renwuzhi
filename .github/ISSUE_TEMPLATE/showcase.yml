@@ -1,0 +1,32 @@
+name: Showcase 投稿
+description: 用 vibe-renwuzhi 做出来了？投到展示墙
+title: "[Showcase] "
+labels: ["showcase"]
+body:
+  - type: checkboxes
+    attributes:
+      label: 确认
+      options:
+        - label: 这不是请人代做一集（代做请走接单，不开 issue）
+          required: true
+  - type: input
+    attributes:
+      label: 作品名
+      placeholder: 《东坡》
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: 抖音/B站链接
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 用到的结构或改动
+      placeholder: 照哪集的结构做的，改了什么
+  - type: checkboxes
+    attributes:
+      label: 授权
+      options:
+        - label: 同意把作品名和链接收进 README 展示墙
+          required: true
