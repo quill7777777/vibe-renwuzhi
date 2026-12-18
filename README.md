@@ -2,6 +2,10 @@
 
 我用 AI 做人物志短片，发在抖音。做了三十多集，最高一集《耕者有其田！》16.6 万播放、1 万赞。这个仓库是我做片子的整套东西：skill、渲染引擎、方法论，都在这了。
 
+<img src="assets/demo.gif" width="360" alt="宣传片开头：16.6万人看过这集，它没有一帧是拍的">
+
+上面这段宣传片也是用这个 skill 本身做的。
+
 ![数据](assets/stats-166k.jpg)
 
 ![封面](assets/cover-wall.jpg)
@@ -22,17 +26,28 @@
 
 ## 怎么用
 
-这是个给 AI 编程助手用的 skill，Claude Code、Codex 都行。
+这是个给 AI 编程助手用的 skill，Claude Code、Codex 都行。一条命令装：
 
 ```bash
-git clone https://github.com/quill7777777/vibe-renwuzhi.git
-# 放进 skills 目录：Claude Code 是 ~/.claude/skills/，Codex 是 ~/.codex/skills/
+npx skills add quill7777777/vibe-renwuzhi
+```
+
+装完再补渲染要用的东西（在装好的 skill 目录里跑）：
+
+```bash
 pip install -r requirements.txt
 python -m playwright install
 python engine/get_fonts.py
 ```
 
 还要装 Chrome 和 ffmpeg。字体没放仓库里，跑上面那条命令自己下。
+
+不想用 npx 的话，手动 clone 也一样：
+
+```bash
+git clone https://github.com/quill7777777/vibe-renwuzhi.git
+# 放进 skills 目录：Claude Code 是 ~/.claude/skills/，Codex 是 ~/.codex/skills/
+```
 
 装好之后跟你的 AI 说一句「用 vibe 人物志做一条片子」，给它一个选题就行，它会按 [SKILL.md](SKILL.md) 的流程走。
 
@@ -62,7 +77,7 @@ engine/             渲染引擎
 references/         视觉、文案、外观的参考
 scripts/            新建工程的脚本
 docs/METHODOLOGY.md 方法论全文
-assets/             数据图和封面
+assets/             演示 GIF、数据图和封面
 ```
 
 ---
@@ -75,7 +90,7 @@ I make biographical short films with AI and post them on Douyin. 30+ episodes so
 
 No voiceover — one subtitle line at the bottom, and the screen acts it out. Every frame is drawn by code (Canvas + Playwright + ffmpeg), 1920×1080 @ 30fps.
 
-To use it: clone into your agent's skills folder (`~/.claude/skills/` or `~/.codex/skills/`), install the requirements, run `python engine/get_fonts.py`, then give your agent a topic. Needs Chrome and ffmpeg.
+To use it: `npx skills add quill7777777/vibe-renwuzhi`, then install the requirements and run `python engine/get_fonts.py` in the installed skill folder, and give your agent a topic. Needs Chrome and ffmpeg.
 
 AI video generation · AI short film · AI documentary · automated video pipeline · programmatic video · code-driven animation · vibe coding · Claude Code skill · agent skills · storytelling · Douyin · TikTok
 
