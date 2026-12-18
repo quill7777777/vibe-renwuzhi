@@ -1,16 +1,24 @@
 # Vibe 人物志
 
-我用 AI 做人物志短片，发在抖音。做了三十多集，最高一集《耕者有其田！》16.6 万播放、1 万赞。这个仓库是我做片子的整套东西：skill、渲染引擎、方法论，都在这了。
+抖音人物志短片，用代码一帧一帧画出来。给一个人物，先看前 20 秒，确认对味再做全片。
+
+我做了 31 集，最高一集《耕者有其田！》16.6 万播放、1 万赞。这个仓库是整套生产系统：skill、渲染引擎、方法论。
+
+他拆爆款做通用讲解，我只做人物志：史料只信一手来源，网传鸡汤和假遗言一律不用。
 
 <img src="assets/demo.gif" width="360" alt="宣传片开头：16.6万人看过这集，它没有一帧是拍的">
 
 上面这段宣传片也是用这个 skill 本身做的。
 
+**English:** Not a general explainer — a biographical-film system. 31 episodes published on Douyin, best 166K views, primary sources only. Every frame drawn by code (Canvas + Playwright + ffmpeg). Install: `npx skills add quill7777777/vibe-renwuzhi`
+
+## What's new
+
+- 2026-12-18 首屏演示 GIF、一条命令安装、SKILL 描述双语重写（只做人物志，通用讲解划界）
+
 ![数据](assets/stats-166k.jpg)
 
 ![封面](assets/cover-wall.jpg)
-
-觉得有用就点个 star，我看看有多少人想用，再决定要不要继续更新。
 
 ## 这片子长什么样
 
@@ -26,7 +34,7 @@
 
 ## 怎么用
 
-这是个给 AI 编程助手用的 skill，Claude Code、Codex 都行。一条命令装：
+这是个给 AI 编程助手用的 skill，Claude Code、Codex 都行。最懒的装法：把这个仓库链接发给你的 agent，让它自己装。或者一条命令：
 
 ```bash
 npx skills add quill7777777/vibe-renwuzhi
@@ -62,6 +70,16 @@ python engine/audio.py <工程目录>
 
 BGM 我不烤进片子里，发的时候自己在抖音叠。
 
+
+## 你说什么，会发生什么
+
+| 你说 | 它做 |
+|---|---|
+| 「用人物志给 XX 做一集」 | 查一手史料→找主线→分镜→先出前 20 秒给你审→全片 |
+| 「照《耕者有其田！》那个感觉做 XX」 | 按那集的结构和画风套新人物 |
+| 「只帮我写文案，先别画」 | 只出史料表和字幕文案 |
+| 「第三镜太空了，改一下」 | 只重做那一镜，截图给你看 |
+
 ## 几个我踩过的坑
 
 - 别画代码假人，画出来必翻车。人物要么用真照片做双色调，要么远景背影，要么干脆只拍他的东西，物在人在。
@@ -96,4 +114,3 @@ AI video generation · AI short film · AI documentary · automated video pipeli
 
 MIT license. Historical photos and music aren't in this repo — sort out your own rights for those.
 
-Star it if it's useful. That's how I know whether to keep updating it.
